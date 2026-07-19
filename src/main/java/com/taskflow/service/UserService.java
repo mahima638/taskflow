@@ -1,5 +1,9 @@
 package com.taskflow.service;
 
-public class UserService {
+import com.taskflow.dto.RegisterRequest;
+
+public interface UserService {
+
+    void registerUser(RegisterRequest request);
 
 }
